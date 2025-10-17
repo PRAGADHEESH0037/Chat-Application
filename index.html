@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chats</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="main-container">
+    <!-- Sender Panel -->
+    <div class="chat-container">
+      <header class="chat-header">Sender 📤</header>
+      <div class="chat-box" id="sender-chat"></div>
+      <form id="sender-form" class="chat-form">
+        <label for="sender-file" class="file-label">📎</label>
+        <input type="file" id="sender-file" style="display:none;">
+        <input type="text" id="sender-input" class="message-input" placeholder="Type a message..." />
+        <button type="submit" class="send-btn">➤</button>
+      </form>
+    </div>
+
+    <!-- Receiver Panel -->
+    <div class="chat-container">
+      <header class="chat-header">Receiver 📥</header>
+      <div class="chat-box" id="receiver-chat"></div>
+      <form id="receiver-form" class="chat-form">
+        <label for="receiver-file" class="file-label">📎</label>
+        <input type="file" id="receiver-file" style="display:none;">
+        <input type="text" id="receiver-input" class="message-input" placeholder="Type a message..." />
+        <button type="submit" class="send-btn">➤</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
